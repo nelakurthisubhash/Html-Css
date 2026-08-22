@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+
+.navbar{
+    border:2px solid black;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    margin:2px;
+    
+}
+
+.navbar a{
+    
+    display: inline;
+    padding: .5em 1em;
+    text-decoration: none;
+    
+}
+.hero{
+    margin: 2px;
+    border: 2px solid black;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../day3/ab.jpg);
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.val{
+text-align: center;
+justify-content: center;
+}
+.container{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr ;
+    gap: 1em;
+}
+.container img{
+    margin: 2px;
+
+    width: 100%;
+}
+.form input{
+    display:inline;
+    justify-items: center;
+    align-items: center;
+    margin: 2em 1em;
+    padding: .5em 1em;
+}

@@ -1,0 +1,35 @@
+table {
+    border-collapse: collapse;
+    width: 40%;
+    text-align: center;
+    font-size: 2em;
+    margin: 0.6em 1em;
+}
+
+
+th, td{
+    border: 2px solid black;
+    border-collapse:collapse;
+    padding: 0.3em 0.8em;
+}
+
+.row1, .c, .c1, .c2, .c3, .c4, .c5{
+    background-color: red;
+    padding:;
+}
+
+.col1, .row2, .row3, .row4, .row5, .row6, .row7{
+    background-color:#24bcc7 ;
+}
+
+.para{
+    background-color: rgb(86, 200, 85);
+}
+
+.col1{
+    background-color: #24bcc7;
+    writing-mode: vertical-rl; 
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+}

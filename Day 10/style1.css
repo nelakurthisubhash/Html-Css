@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: sans-serif;
+}
+
+
+.form_container {
+    width: 400px;
+    margin: 3em auto;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+    margin: 1em;
+    font-size: 3em;
+}
+
+form {
+    padding: 1em;
+    border-radius: 3px;
+
+    box-shadow: 0 0 5px gray;
+}
+
+form input {
+    width: 100%;
+    padding: .5em 1em;
+    margin: .5em 0;
+
+    border: 1px solid gray;
+    border-radius: 3px;
+
+    font-size: 1em;
+
+}
+
+form input[type="submit"] {
+    background: blue;
+    color: white;
+    border: none;
+}
+
+form h4 {
+    text-align: center;
+}
+
+form a {
+    color: blue;
+    margin: 1em;
+    text-decoration: none;
+}

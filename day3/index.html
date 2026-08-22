@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinayaka Chaturthi Poster</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f6a623;
+      text-align: center;
+      overflow: hidden;
+      perspective: 1000px;
+    }
+
+    .poster {
+      padding: 30px;
+      background: linear-gradient(#f6a623, #f5c469);
+      border: 15px solid #e67e22;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 900px;
+      margin: 30px auto;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .poster h1 {
+      font-size: 2.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #6b0f0f;
+      animation: textGlow 2s infinite alternate;
+    }
+
+    .welcome {
+      font-size: 2.5em;
+      color: #145a32;
+      margin: 15px 0;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .vinayaka {
+      font-size: 3em;
+      font-weight: bold;
+      color: #b30000;
+      margin: 15px 0;
+      animation: pulse 2s infinite;
+    }
+
+    .date {
+      font-size: 2.5em;
+      font-weight: bold;
+      color: #145a32;
+    }
+
+    .small {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .place {
+      font-size: 2em;
+      font-weight: bold;
+      color: #b30000;
+      margin-top: 10px;
+    }
+
+    .ganesh img {
+      margin-top: 20px;
+      width: 280px;
+      max-width: 100%;
+      animation: zoomIn 5s infinite alternate;
+    }
+
+    /* ANIMATIONS */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    @keyframes zoomIn {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.05); }
+    }
+
+    @keyframes textGlow {
+      from { text-shadow: 0 0 10px #ff5733; }
+      to { text-shadow: 0 0 25px #ffbd33; }
+    }
+
+    /* Floating flowers */
+    .flower {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      background: radial-gradient(circle, #ff4d4d, #cc0000);
+      border-radius: 50%;
+      animation: floatDown 10s linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes floatDown {
+      from { transform: translateY(-100px) rotate(0deg); }
+      to { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    /* 3D rotating cube */
+    .cube {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      width: 50px;
+      height: 50px;
+      transform-style: preserve-3d;
+      animation: rotateCube 6s linear infinite;
+    }
+
+    .cube div {
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      background: rgba(255, 255, 255, 0.4);
+      border: 2px solid #fff;
+    }
+
+    .cube div:nth-child(1) { transform: rotateY(0deg) translateZ(25px); }
+    .cube div:nth-child(2) { transform: rotateY(90deg) translateZ(25px); }
+    .cube div:nth-child(3) { transform: rotateY(180deg) translateZ(25px); }
+    .cube div:nth-child(4) { transform: rotateY(-90deg) translateZ(25px); }
+    .cube div:nth-child(5) { transform: rotateX(90deg) translateZ(25px); }
+    .cube div:nth-child(6) { transform: rotateX(-90deg) translateZ(25px); }
+
+    @keyframes rotateCube {
+      from { transform: rotateX(0) rotateY(0); }
+      to { transform: rotateX(360deg) rotateY(360deg); }
+    }
+
+    /* 3D bouncing sphere */
+    .sphere {
+      position: absolute;
+      bottom: 50px;
+      right: 50px;
+      width: 60px;
+      height: 60px;
+      background: radial-gradient(circle, #ffd633, #ff9900);
+      border-radius: 50%;
+      animation: bounce 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0) scale(1); }
+      to { transform: translateY(-80px) scale(1.1); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating shapes -->
+  <div class="cube">
+    <div></div><div></div><div></div>
+    <div></div><div></div><div></div>
+  </div>
+  <div class="sphere"></div>
+
+  <!-- Poster -->
+  <div class="poster">
+    <h1>NTR GANESH COMMITTEE</h1>
+    <div class="welcome">WELCOME</div>
+    <div class="vinayaka">VINAYAKA<br>CHATURTHI</div>
+    <div class="date">27<sup>th</sup></div>
+    <div class="small">THIS MONTH</div>
+    <div class="place">GADEGUDURU</div>
+    <div class="ganesh">
+      <img src="fd050479-bc97-431e-bf3b-707d9c20d388.jpg" alt="Lord Ganesh">
+    </div>
+  </div>
+
+  <!-- Flowers will be generated dynamically -->
+  <script>
+    // Create floating flowers
+    for(let i=0; i<15; i++){
+      let flower = document.createElement("div");
+      flower.className = "flower";
+      flower.style.left = Math.random() * window.innerWidth + "px";
+      flower.style.animationDuration = (5 + Math.random()*10) + "s";
+      flower.style.opacity = Math.random();
+      document.body.appendChild(flower);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+.clr1, .clr2, .clr3 {
+    height: 20vh;
+    width: 20vh;   
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+}
+.clr1 {
+    background-color: rgb(122, 128, 0);
+    margin-left: 10vh;
+}
+.clr2 {
+    background-color: blue;
+    margin:50px;
+    margin-left: 90vh;
+}
+.clr3 {
+    background-color: yellow;
+    color: black;
+    margin-left: 170vh;
+}
